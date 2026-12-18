@@ -15,10 +15,10 @@
     --border: #d0d5de;
     --border-bright: #b8c0d0;
     --text: #0a0c0f;
-    --text-dim: #4a5366;
-    --text-faint: #8a93a6;
-    --accent: #d4ff3f;
-    --accent-dim: #a8cc2f;
+    --text-dim: #3d4659;
+    --text-faint: #6b7585;
+    --accent: #5b7700;
+    --accent-dim: #476000;
     --signal: #ff5e3a;
     --grid: rgba(0, 0, 0, 0.04);
   }
@@ -75,7 +75,7 @@
     width: 8px; height: 8px;
     border-radius: 50%;
     background: var(--accent);
-    box-shadow: 0 0 12px var(--accent);
+    box-shadow: 0 0 8px rgba(91, 119, 0, 0.4);
     animation: pulse 2s ease-in-out infinite;
   }
   @keyframes pulse {
@@ -223,7 +223,7 @@
   .hero-card-body .num { color: var(--text-faint); user-select: none; }
   .hero-card-body .key { color: var(--accent); }
   .hero-card-body .val { color: var(--text); }
-  .hero-card-body .str { color: #e8ebf0; }
+  .hero-card-body .str { color: #1a5c8a; }
   .hero-card-body .arr { color: var(--text-dim); }
   .hero-card-body .comment { color: var(--text-faint); font-style: italic; }
   .hero-card-body .cursor {
@@ -402,11 +402,11 @@
     transition: background 0.3s;
   }
   .exp-item:hover {
-    background: linear-gradient(90deg, transparent, rgba(212, 255, 63, 0.03), transparent);
+    background: linear-gradient(90deg, transparent, rgba(91, 119, 0, 0.04), transparent);
   }
   .exp-item:hover .exp-marker {
     background: var(--accent);
-    box-shadow: 0 0 20px var(--accent);
+    box-shadow: 0 0 12px rgba(91, 119, 0, 0.3);
   }
   .exp-item:hover .exp-title { color: var(--accent); }
 
