@@ -17,8 +17,8 @@
     --text: #0a0c0f;
     --text-dim: #3d4659;
     --text-faint: #6b7585;
-    --accent: #5b7700;
-    --accent-dim: #476000;
+    --accent: #000000;
+    --accent-dim: #1a1a1a;
     --signal: #ff5e3a;
     --grid: rgba(0, 0, 0, 0.04);
   }
@@ -75,7 +75,7 @@
     width: 8px; height: 8px;
     border-radius: 50%;
     background: var(--accent);
-    box-shadow: 0 0 8px rgba(91, 119, 0, 0.4);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
     animation: pulse 2s ease-in-out infinite;
   }
   @keyframes pulse {
@@ -402,11 +402,11 @@
     transition: background 0.3s;
   }
   .exp-item:hover {
-    background: linear-gradient(90deg, transparent, rgba(91, 119, 0, 0.04), transparent);
+    background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.03), transparent);
   }
   .exp-item:hover .exp-marker {
     background: var(--accent);
-    box-shadow: 0 0 12px rgba(91, 119, 0, 0.3);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
   }
   .exp-item:hover .exp-title { color: var(--accent); }
 
